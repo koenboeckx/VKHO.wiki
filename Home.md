@@ -6,10 +6,10 @@
     * Later: for non-symmetric game (N Tanks vs. M RPG)
 1. MCTS with Neural Nets (AlphaGo Zero)
 1. Develop MARL algorithms to find strategies that scale
-* (Q- (Littman))
-* Independent Q-learning
-* COMA
-* QMIX
+    * (Q- (Littman))
+    * Independent Q-learning
+    * COMA
+    * QMIX
 1. Extend game to partially observable situation
 1. Conclusion
 
